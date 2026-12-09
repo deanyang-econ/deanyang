@@ -17,7 +17,7 @@ The [NBER Reporter](https://www.nber.org/reporter/2025number1/international-migr
 
 PAPERS NEWLY CONDITIONALLY ACCEPTED, FORTHCOMING, OR IN PRINT
 
-* [The Price of Faith: Economic Costs and Religious Adaptation in Sub-Saharan Africa](/deanyang/files/workingpapers/montero-yang-yentzen-2026-09-price-of-faith.pdf), conditionally accepted, _Quarterly Journal of Economics_. (with Eduardo Montero and Triana Yentzen)
+* [The Price of Faith: Economic Costs and Religious Adaptation in Sub-Saharan Africa](/deanyang/files/workingpapers/montero-yang-yentzen-2026-09-price-of-faith.pdf), forthcoming, _Quarterly Journal of Economics_. (with Eduardo Montero and Triana Yentzen)
 
 * [International Migration and Economic Development](/deanyang/files/yang-2026-international-migration-economic-development.pdf), _Annual Review of Economics_, Vol. 18, 2026.
 
