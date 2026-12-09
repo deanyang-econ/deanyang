@@ -14,7 +14,7 @@ author_profile: true
 
 ## FORTHCOMING
 
-* [The Price of Faith: Economic Costs and Religious Adaptation in Sub-Saharan Africa](/deanyang/files/workingpapers/montero-yang-yentzen-2026-09-price-of-faith.pdf) (with Eduardo Montero and Triana Yentzen). Forthcoming, *Quarterly Journal of Economics*.
+* [The Price of Faith: Economic Costs and Religious Adaptation in Sub-Saharan Africa](/deanyang/files/montero-yang-yentzen-2026-12-price-of-faith.pdf) (with Eduardo Montero and Triana Yentzen). Forthcoming, *Quarterly Journal of Economics*.
 
 <!-- FORTHCOMING OR CONDITIONALLY ACCEPTED section commented out — no papers currently in this category
 
