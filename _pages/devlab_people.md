@@ -116,7 +116,7 @@ Department of Economics, LSA
 
 <a  target="_blank" href="https://www.linkedin.com/in/akshara-eswar-76b782318/">
 
-<div class="devlab-image-container"><img src='/deanyang/files/profiles/Akshara Eswar.jpg'></div>
+<div class="devlab-image-container"><img src='/deanyang/files/profiles/Akshara Eswar-crop.jpg'></div>
 
 <strong>Akshara Eswar</strong><br>
 </a>
