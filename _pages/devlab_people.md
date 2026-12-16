@@ -112,6 +112,22 @@ Department of Economics, LSA
 
 <!-- /////////////////////////Item -->
 
+<div class="devlab-item" data-search="akshara eswar undergraduate student department of economics lsa ross school of business">
+
+<a  target="_blank" href="https://www.linkedin.com/in/akshara-eswar-76b782318/">
+
+<div class="devlab-image-container"><img src='/deanyang/files/profiles/Akshara Eswar.jpg'></div>
+
+<strong>Akshara Eswar</strong><br>
+</a>
+Undergraduate Student<br>
+Department of Economics, LSA<br>
+Business Minor, Ross School of Business
+
+</div>
+
+<!-- /////////////////////////Item -->
+
 <div class="devlab-item" data-search="evan jose evans undergraduate student department of economics lsa">
 
 <a href="#">
